@@ -1,8 +1,8 @@
 class MynaJournal < Formula
   desc "Terminal journal with editable word wrap, themes, and encrypted notes"
   homepage "https://github.com/sebiimaks/MynaJournal"
-  url "https://github.com/sebiimaks/MynaJournal/releases/download/v0.24.4/myna-journal_0.24.4_macos-arm64.tar.gz"
-  sha256 "8d9fb6cd2a13a39bda7f39b4abc908f96915b151287ec32525ca349229e7cb26"
+  url "https://github.com/sebiimaks/MynaJournal/releases/download/v0.25.0/myna-journal_0.25.0_macos-arm64.tar.gz"
+  sha256 "eeb59f21a559f79c1005448378b62c9c42b87b79156a4c4be5d7b2ae05d2524a"
   license "MIT"
 
   depends_on arch: :arm64
